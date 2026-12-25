@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+/DK.png
+/DK.svg
+/DK-Sage.png
+/DK-Sage.svg
+/NoorBlink.gif
+/kitten.png
+/poster.jpg

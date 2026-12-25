@@ -1,71 +1,41 @@
-# NoorBlink
+﻿# NoorBlink
 
-NoorBlink creates a blinking animated GIF from an image included in the script. You do not need a separate image file.
+A photograph blinks in colored zeros and ones. Made by Divyanshu Kumar with Python, NumPy and Pillow.
 
-## What you need
+## Watching on a phone
 
-Python 3 and the `NoorBlink.py` file. You'll also install NumPy and Pillow below.
+Turn your phone sideways after the opening animation. Tap the profile icon beside Run for the story behind NoorBlink and links to my work. Tap **Run** to watch the animation or **← Code** to return to the editor. Running modified code shows a BlinkError at the first changed line. Choose **Reset** and **Reset file** to restore the original, or **Cancel** to keep your edits.
 
-## Make the GIF
+Use the file menu in the [playground](index.html) to read the complete browser script or the bundled NoorBlink.py source. Run always previews the original JavaScript animation. Choose **noor-eyes.jpg** to preview the photo and tap **Download** to save it. Switching files keeps your edits until you reload. The red Reset button appears only after a change. Edited text stays in your browser and is never executed. You can also [watch the MP4](NoorBlink.mp4).
 
-### 1. Install Python
+The vertical video shows two loops rendered from the same eye animation and binary grid as the terminal version. The export uses a larger grid height, brighter digits and a title for phone screens.
 
-If needed, install Python 3 from https://www.python.org/downloads/. On Windows, select "Add Python to PATH" during installation.
+## Run it live on a computer
 
-### 2. Put the script in a folder
+Save [NoorBlink.py](NoorBlink.py) and open a terminal in its folder. Use Python 3.10 or newer and a terminal with true color support, such as Windows Terminal or the VS Code terminal.
 
-Save `NoorBlink.py` in a folder. Keep the whole file, including the long image data inside it.
-
-### 3. Open a terminal
-
-In VS Code, choose File > Open Folder and open your folder. Then choose Terminal > New Terminal.
-
-On Windows, you can also open the folder in File Explorer, type `cmd` in its address bar, and press Enter.
-
-### 4. Check Python
-
-Type this in the terminal and press Enter:
-
-```
-python --version
-```
-
-You should see a Python 3 version. If not, check your installation and PATH.
-
-### 5. Install the packages
-
-Run this command and wait for the installation to finish:
-
-```
-python -m pip install numpy pillow
-```
-
-### 6. Create the GIF
-
-In the same terminal, run:
-
-```
+```sh
+python -m pip install numpy "Pillow>=10.1"
 python NoorBlink.py
 ```
 
-Wait for the script to finish. Open `NoorBlink.gif` in the same folder to see the animation.
+Maximize the terminal and reduce the font size to fit about 120 columns and 35 rows. Press **Ctrl+C** to stop. If you see escape codes, run the command in a terminal instead of an output panel. On macOS or Linux, use python3 if needed.
 
-Running it again replaces the GIF. Rename or copy it first if you want to keep the earlier result.
+## How the blink works
 
-## How it works
+The script embeds a still photo. Curves trace the eyelids, and Python moves the lids, gaze and hair over a 6.4-second cycle. Each grid cell gets a digit and a color based on the animated portrait. The coordinates are specific to this photo.
 
-The script reads the embedded image, makes frames with moving eyes and a blink, and adds a grid of colored 0s and 1s. It then combines the frames into a looping GIF.
+## Export and share
 
-The image and eye positions are built into the script. A different image would require changes to the image dimensions and eye coordinates in the code.
+To rebuild the silent 1080 x 1920 video, run these commands in the project folder. The export replaces NoorBlink.mp4.
 
-## Troubleshooting
+```sh
+python -m pip install imageio-ffmpeg
+python export_reel.py
+```
 
-If a module is missing, rerun the installation command from step 5 using the same Python you use to run the script.
-
-If the script is not found, check that the terminal is open in the folder containing `NoorBlink.py`.
+For the interactive link, publish just index.html on a static website and share its public page URL in your bio.
 
 ## License
 
-Apache License 2.0. See [LICENSE](LICENSE).
-
-Copyright 2026 Divyanshu Kumar
+Copyright 2026 Divyanshu Kumar. The code is licensed under [Apache 2.0](LICENSE). The source photograph is separate from the code license.
